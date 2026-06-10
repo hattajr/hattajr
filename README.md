@@ -1,6 +1,6 @@
 # **Hi there!** 
 
-I'am a Full stack Data scientist/ML Engineer working on developing and implementing end-to-end machine learning system. In particular, my work covers exploratory data analysis, model development, and model deployment (e.g., MLOps, CD/CI, monitoring).
+I'am a experienced Software Engineer working on developing and implementing end-to-end scalable AI/DATA platfrom. My work covers designing and building data platforms, model development, deployment, monitoring and of course dashboarding!
 
 - 🔭 I'm currently working on building a Machine learning Ops for Healthcare sector
 - 🌱 Interested in Data Warehouse/Mart/Lakehouse + Distributed computing architecture
