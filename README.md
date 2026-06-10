@@ -1,6 +1,6 @@
 # **Hi there!** 
 
-I'am a experienced Software Engineer working on developing and implementing end-to-end scalable AI/DATA platfrom. My work covers designing and building data platforms, model development, deployment, monitoring and of course dashboarding!
+I am an experienced Software Engineer with expertise in building end-to-end scalable AI and data platforms. My work spans data platform architecture, machine learning model development, deployment, monitoring, and dashboarding!
 
 - 🔭 I'm currently working on building a Machine learning Ops for Healthcare sector
 - 🌱 Interested in Data Warehouse/Mart/Lakehouse + Distributed computing architecture
