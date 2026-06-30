@@ -2,7 +2,7 @@
 
 I am an experienced Software Engineer with expertise in building end-to-end scalable AI and data platforms. My work spans data platform architecture, machine learning model development, deployment, monitoring, and dashboarding!
 
-- 🔭 I'm currently working on building a Machine learning Ops for Healthcare sector
+- 🔭 I'm currently working on building a AI/Data platform for Healthcare sector
 - 🌱 Interested in Data Warehouse/Mart/Lakehouse + Distributed computing architecture
 - 📊 I love comprehensive and interactive visualization
 - 🇰🇷  Currently living in South Korea
